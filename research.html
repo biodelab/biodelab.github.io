@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research — BioDE Lab | University of Patras</title>
+<meta name="description" content="Research at the BioDE Lab: photosynthesis and light harvesting, heme proteins and bioenergetics, gene-editing nucleases and biomolecular engineering, disordered proteins and condensates, and molecular simulation on HPC.">
+<link rel="icon" href="assets/images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="inner-page">
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/images/logo.png" alt="BioDE Lab logo">
+    </a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="research.html" class="active">Research</a>
+      <a href="people.html">People</a>
+      <a href="publications.html">Publications</a>
+      <a href="news.html">News</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="slide-bg" style="background:radial-gradient(circle at 30% 20%,#7a2436 0%,#2c4571 60%,#1c1c1c 100%);"></div>
+  <div class="slide-overlay"></div>
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Research</div>
+    <span class="eyebrow">What We Study</span>
+    <h1>Research</h1>
+    <p>We use molecular simulation and theory to explain how biomolecular machines work — from photosynthetic antennas to gene-editing nucleases — and we use that understanding to engineer new ones.</p>
+  </div>
+</section>
+
+<!-- ================= AREA 1 ================= -->
+<section class="section" id="photosynthesis">
+  <div class="container mission">
+    <div>
+      <span class="eyebrow">Research Area 01</span>
+      <h2>Photosynthesis &amp; Light Harvesting</h2>
+      <p>We study the antenna systems that capture sunlight in plants and microalgae — the major light-harvesting complex of Photosystem II (LHCII), the minor antenna CP29, the PsbS subunit and the xanthophyll cycle — to explain how absorbed energy is routed to the reaction centre and, when light is excessive, safely dissipated as heat.</p>
+      <p>In diatoms we work on fucoxanthin chlorophyll <em>a/c</em>-binding proteins (FCP) and the photoprotective LHCX proteins: how water and proton conduits, chlorophyll <em>c</em> electrostatics and hydrophobic mismatch within the thylakoid membrane shape the switch between light harvesting and photoprotection. Long simulations analysed with machine learning resolve the functional macrostates behind that switch.</p>
+      <ul class="footer-links" style="margin-top:22px;">
+        <li>— Photosystem II antenna: LHCII, CP29, PsbS, zeaxanthin</li>
+        <li>— Diatom FCP complexes and LHCX photoprotection</li>
+        <li>— Non-photochemical quenching and membrane organisation</li>
+      </ul>
+    </div>
+    <div class="mission-visual">
+      <div class="card-icon icon-green" style="width:110px;height:110px;border-radius:50%;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:52px;height:52px;"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AREA 2 ================= -->
+<section class="section section-alt" id="heme">
+  <div class="container mission">
+    <div class="mission-visual" style="order:-1;">
+      <div class="card-icon icon-maroon" style="width:110px;height:110px;border-radius:50%;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:52px;height:52px;"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 5v3M12 16v3M5 12h3M16 12h3"/></svg>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">Research Area 02</span>
+      <h2>Heme Proteins &amp; Bioenergetics</h2>
+      <p>We investigate how proteins control the reactivity of metal centres: cytochrome <em>c</em> oxidase, nitric oxide reductase and myoglobin. These are the enzymes that reduce oxygen to water, detoxify nitric oxide and bind small ligands — processes at the heart of biological energy conversion.</p>
+      <p>By combining density functional theory with QM/MM embedding and molecular dynamics, and by interpreting time-resolved resonance Raman and FTIR spectroscopy, we resolve ferryl-oxo intermediates, ligand discrimination, and the proton and electron transfer pathways that couple chemistry to protein motion.</p>
+      <ul class="footer-links" style="margin-top:22px;">
+        <li>— Heme-copper oxidases (aa<sub>3</sub>, ba<sub>3</sub>) and nitric oxide reductase</li>
+        <li>— Ferryl intermediates, ligand binding and proton channels</li>
+        <li>— DFT, QM/MM and spectroscopic interpretation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AREA 3 ================= -->
+<section class="section" id="engineering">
+  <div class="container mission">
+    <div>
+      <span class="eyebrow">Research Area 03</span>
+      <h2>Gene Editing &amp; Biomolecular Engineering</h2>
+      <p>RNA-guided endonucleases are reprogrammable tools for genome editing. We simulate CRISPR-Cas9, Cas12 variants and the eukaryotic Fanzor systems to rationalise specificity, allosteric communication and cleavage, and to propose variants with improved or altered activity.</p>
+      <p>Engineering projects in the lab include salt-tolerant Cas12f1 variants, Cas12j nickases with controlled strand cleavage, and biocatalysts such as feruloyl esterases and MHET hydrolases for polyester deconstruction.</p>
+      <ul class="footer-links" style="margin-top:22px;">
+        <li>— CRISPR-Cas12/Cas9 and Fanzor dynamics and allostery</li>
+        <li>— Engineered nucleases: salt tolerance, nickase activity</li>
+        <li>— Enzyme engineering (MHET hydrolases, feruloyl esterases)</li>
+      </ul>
+    </div>
+    <div class="mission-visual">
+      <div class="card-icon icon-blue" style="width:110px;height:110px;border-radius:50%;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:52px;height:52px;"><path d="M7 3c0 6 10 6 10 12M17 3c0 6-10 6-10 12M7 21h10"/><path d="M8 7h8M8 11h8M8 15h8"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AREA 4 ================= -->
+<section class="section section-alt" id="permeases">
+  <div class="container mission">
+    <div class="mission-visual" style="order:-1;">
+      <div class="card-icon icon-coral" style="width:110px;height:110px;border-radius:50%;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:52px;height:52px;"><path d="M3 8h6M15 8h6M3 16h6M15 16h6"/><path d="M9 8v8M15 8v8"/><path d="M12 3v18M9.5 18.5 12 21l2.5-2.5"/></svg>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">Research Area 04</span>
+      <h2>Permeases &amp; Membrane Transport</h2>
+      <p>Permeases are membrane transporters that carry sugars, amino acids, ions and other nutrients across the cell envelope. To do this they cycle between conformations that open alternately to each side of the membrane, coupling substrate binding and release to large-scale structural rearrangements.</p>
+      <p>We simulate bacterial permeases and transporters embedded in realistic lipid bilayers to map these conformational cycles, identify the gating and binding determinants of transport, and locate the states and pockets that can be targeted for drug design. Long all-atom simulations, enhanced sampling and Markov state models connect atomic detail to the transport mechanism.</p>
+      <ul class="footer-links" style="margin-top:22px;">
+        <li>— Bacterial permeases and transporters in membrane environments</li>
+        <li>— Alternating-access conformational cycles and gating</li>
+        <li>— Transporters as targets for drug design</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AREA 5 ================= -->
+<section class="section" id="disorder">
+  <div class="container mission">
+    <div>
+      <span class="eyebrow">Research Area 05</span>
+      <h2>Disordered Proteins, Condensates &amp; Stability</h2>
+      <p>A growing part of the lab addresses systems that crystallography cannot reach: intrinsically disordered proteins, biomolecular condensates and the rules that make proteins thermostable.</p>
+      <p>We combine simulation with sequence and structural analysis to describe disordered ensembles and condensate behaviour, and to design peptides that control how proteins partition into condensates. We also study thermostable enzymes from extremophile organisms to understand what molecular features buy stability.</p>
+      <ul class="footer-links" style="margin-top:22px;">
+        <li>— Intrinsically disordered proteins and biomolecular condensates</li>
+        <li>— Peptide design for condensate control</li>
+        <li>— Protein thermostability and extremophile enzymes</li>
+      </ul>
+    </div>
+    <div class="mission-visual">
+      <div class="card-icon icon-maroon" style="width:110px;height:110px;border-radius:50%;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:52px;height:52px;"><path d="M3 9c2.5-4 5-4 7.5 0S15.5 13 18 9s3-4 3-4"/><path d="M3 16c2.5-4 5-4 7.5 0s5-4 7.5 0 3 4 3 4"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= METHODS ================= -->
+<section class="section section-alt" id="methods">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">How We Work</span>
+      <h2>Methods &amp; High-Performance Computing</h2>
+      <p>Molecular dynamics is our microscope. We run long, enhanced-sampling simulations on European supercomputers and analyse them with statistical and machine-learning methods.</p>
+    </div>
+    <div class="skill-tags" style="justify-content:center;">
+      <span class="skill-tag">All-atom MD (GROMACS)</span>
+      <span class="skill-tag">Accelerated MD</span>
+      <span class="skill-tag">Metadynamics (multiwalkers)</span>
+      <span class="skill-tag">Parallel tempering metadynamics (WTE)</span>
+      <span class="skill-tag">Density Functional Theory</span>
+      <span class="skill-tag">Coarse-Grained MD</span>
+      <span class="skill-tag">QM/MM</span>
+      <span class="skill-tag">Protein–protein docking</span>
+      <span class="skill-tag">Markov State Models</span>
+      <span class="skill-tag">VAMPNet</span>
+      <span class="skill-tag">PCA &amp; clustering</span>
+      <span class="skill-tag">Python analysis pipelines</span>
+      <span class="skill-tag">EuroHPC &amp; PRACE</span>
+      <span class="skill-tag">MareNostrum · SuperMUC-NG · HLRS · ARIS</span>
+      
+    </div>
+    <p style="color:var(--text-light); max-width:820px; margin:32px auto 0; text-align:center; font-size:0.95rem;">Simulations are supported by allocations from EuroHPC JU (Extreme Scale and Regular Access), PRACE/DECI, and the Greek ARIS infrastructure. Most recently, the lab secured two EuroHPC JU access grants worth over <strong>€1.2 million</strong>, providing more than <strong>46 million computing hours</strong> on the MareNostrum5 (MN5) supercomputer.</p>
+  </div>
+</section>
+
+<!-- ================= FUNDING ================= -->
+<section class="section">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">With Support From</span>
+      <h2>Funding &amp; Acknowledgments</h2>
+    </div>
+    <div class="funders">
+      <div class="funder-badge">Horizon Europe · MSCA</div>
+      <div class="funder-badge">EuroHPC JU</div>
+      <div class="funder-badge">H.F.R.I.</div>
+      <div class="funder-badge">PRACE / DECI</div>
+      <div class="funder-badge">GRNET ARIS</div>
+      <div class="funder-badge">University of Patras</div>
+    </div>
+    <p style="color:var(--text-light); max-width:820px; margin:32px auto 0; text-align:center; font-size:0.95rem;">The lab has secured two EuroHPC JU access grants worth over <strong>€1.2 million</strong>, providing more than <strong>46 million computing hours</strong> on the MareNostrum5 (MN5) supercomputer.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><img src="assets/images/logo.png" alt="BioDE Lab"><span>BioDE Lab</span></div>
+        <p>Biomolecular Dynamics &amp; Engineering — studying the physics and design of life's molecular machines at the University of Patras.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="research.html">Research</a></li>
+          <li><a href="people.html">People</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="news.html">News</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Lab</h4>
+        <ul class="footer-links">
+          <li><a href="people.html#join">Join Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html#location">Location</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li>Department of Chemical Engineering</li>
+          <li>University of Patras</li>
+          <li>Patras, Greece</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> BioDE Lab, University of Patras. All rights reserved. Designed &amp; developed by <a href="https://michaelkordas.com" target="_blank" rel="noopener">Michael Kordas</a>.</span>
+      <span>Biomolecular Dynamics &amp; Engineering</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
